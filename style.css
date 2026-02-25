@@ -591,10 +591,28 @@ body {
     transition: 0.4s ease;
 }
 
+/* Dial Rotation Animation */
+
 .dial-item img {
     width: 100%;
     height: 100%;
     object-fit: contain;
+
+    animation: dialRotate 20s linear infinite;
+}
+
+/* Rotation Keyframes */
+
+@keyframes dialRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
 }
 
 /* Text Inside Dial */
@@ -666,6 +684,330 @@ body {
     margin-bottom: 40px;
 }
 
+/* ===============================
+   SECTORS SECTION
+================================= */
+
+.sectors-section {
+
+    background: #111827;
+    padding: 120px 80px;
+    overflow: hidden;
+
+}
+
+
+/* HEADER */
+
+.sectors-header {
+
+    margin-bottom: 80px;
+    --bs-gutter-x: 120px;
+
+}
+
+
+.sectors-header h2 {
+
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    color: #fff;
+
+}
+
+
+.sectors-header p {
+
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    color: #fff;
+
+}
+
+
+/* CAROUSEL */
+
+.sectors-carousel {
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+.sectors-slider {
+    overflow: hidden;
+    position: relative;
+}
+
+.sectors-track {
+
+    display: flex;
+    gap: 10px;
+    transition: transform 0.45s ease;
+
+}
+
+
+
+/* CARD */
+
+.sector-card {
+
+    min-width: 302px;
+    height: 371px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+
+}
+
+
+.sector-card img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+
+/* TEXT */
+
+.sector-card span {
+
+    position: absolute;
+    bottom: 18px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-family: 'Orbitron';
+    font-weight: 800;
+    font-size: 20px;
+    color: #ED1D24;
+
+    white-space: nowrap;
+    /* prevents line break */
+    text-align: center;
+
+}
+
+
+/* NEXT BUTTON */
+
+.sector-next {
+
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 41px;
+    height: 41px;
+
+    border-radius: 5px;
+
+    background: #ED1D24;
+    color: #fff;
+
+    border: none;
+
+
+    cursor: pointer;
+
+    z-index: 5;
+
+    /* PERFECT CENTER */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px;
+
+}
+
+.sector-next span {
+    font-size: 26px;
+    line-height: 1;
+    transform: translateY(-1px);
+    /* micro-adjust for visual center */
+}
+
+/* ===============================
+   CLIENTS SECTION
+================================= */
+
+.clients-section {
+
+    background: #010A1A;
+    padding: 120px 80px;
+
+}
+
+
+/* Container */
+
+.clients-container {
+
+    max-width: 1300px;
+    margin: auto;
+
+}
+
+
+/* Header */
+
+.clients-header {
+
+    text-align: center;
+    margin-bottom: 70px;
+
+}
+
+.clients-header h2 {
+
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 45px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+
+}
+
+.clients-header p {
+
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    color: #FFFFFF;
+    max-width: 750px;
+    margin: auto;
+
+}
+
+
+/* Grid */
+
+.clients-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    align-items: stretch;
+
+
+}
+
+
+/* Card */
+
+.client-card {
+
+    background: #E5191F1A;
+    border-radius: 20px;
+    padding: 28px;
+    min-height: 330px;
+
+}
+
+
+/* Stars */
+
+.stars-pill {
+
+    display: inline-block;
+
+    background: #E5191F1A;
+
+    color: #ED1D24;
+
+    padding: 6px 14px;
+
+    border-radius: 50px;
+
+    font-size: 30px;
+
+    margin-bottom: 18px;
+
+}
+
+
+/* Review */
+
+.review-text {
+
+    font-family: 'Public Sans', sans-serif;
+
+    font-weight: 400;
+
+    font-style: italic;
+
+    font-size: 16px;
+
+    color: #FFFFFF;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+
+    overflow: hidden;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
+
+    cursor: pointer;
+
+}
+
+
+/* Expand on Click */
+
+.review-text.expanded {
+
+    -webkit-line-clamp: unset;
+    overflow: visible;
+
+}
+
+
+/* Name */
+
+.client-card h4 {
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-weight: 700;
+
+    font-size: 20px;
+
+    color: #FFFFFF;
+
+    margin-bottom: 6px;
+
+    margin-top: auto;
+
+}
+
+
+/* Designation */
+
+.designation {
+
+    font-family: 'Public Sans', sans-serif;
+
+    font-weight: 500;
+
+    font-size: 14px;
+
+    color: #FFFFFF80;
+
+}
+
 
 
 /* ===============================
@@ -704,6 +1046,10 @@ body {
         margin-top: -136px;
         position: relative;
     }
+
+    .dial-text {
+        font-size: 13px;
+    }
 }
 
 @media (max-width: 1024px) {
@@ -734,6 +1080,18 @@ body {
         overflow: hidden;
         margin-top: -136px;
         position: relative;
+    }
+
+    .dial-text {
+        font-size: 12px;
+    }
+
+    .clients-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 25px;
+
     }
 }
 
@@ -814,6 +1172,116 @@ body {
     .solutions-header p {
         padding-left: 0px;
     }
+
+    .maintenance-section {
+        padding: 100px 40px;
+    }
+
+    /* Heading */
+
+    .maintenance-header h2 {
+        font-size: 36px;
+    }
+
+    .maintenance-header p {
+        font-size: 16px;
+        margin-bottom: 60px;
+    }
+
+    /* Dial Wrapper */
+
+    .maintenance-dial-wrapper {
+        margin-bottom: 60px;
+    }
+
+    /* Dial Sizes */
+
+    .dial-large {
+        width: 260px;
+        height: 260px;
+    }
+
+    .dial-medium {
+        width: 210px;
+        height: 210px;
+    }
+
+    .dial-small {
+        width: 170px;
+        height: 170px;
+    }
+
+    /* Overlapping Adjustments */
+
+    .dial-left-2 {
+        margin-right: -10px;
+        margin-top: 80px;
+    }
+
+    .dial-left-1 {
+        margin-right: -12px;
+        margin-top: 45px;
+    }
+
+    .dial-right-1 {
+        margin-left: -12px;
+        margin-top: 45px;
+    }
+
+    .dial-right-2 {
+        margin-left: -10px;
+        margin-top: 80px;
+    }
+
+    /* Text */
+
+    .dial-text {
+        font-size: 10px;
+        padding: 18px;
+    }
+
+    .sectors-section {
+        padding: 100px 40px;
+    }
+
+
+    .sectors-header {
+        --bs-gutter-x: 40px;
+    }
+
+    .clients-section {
+
+        padding: 80px 40px;
+
+    }
+
+    .clients-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 25px;
+
+    }
+
+    .clients-header h2 {
+
+        font-size: 34px;
+
+    }
+}
+
+@media (max-width: 890px) {
+
+    .protection-section {
+        padding: 450px 20px 20px 20px;
+        margin-top: -450px;
+    }
+
+    .dial-text {
+        font-size: 7px;
+        padding: 18px;
+    }
+
 }
 
 @media (max-width: 576px) {
@@ -957,6 +1425,119 @@ body {
     .primary-btn {
         padding: 12px 25px;
         font-size: 14px;
+    }
+
+    .maintenance-section {
+        padding: 70px 20px;
+    }
+
+    /* Heading */
+
+    .maintenance-header h2 {
+        font-size: 26px;
+    }
+
+    .maintenance-header p {
+        font-size: 14px;
+        margin-bottom: 40px;
+    }
+
+    /* Vertical Layout */
+
+    .maintenance-dial-wrapper {
+
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* Reset Overlaps */
+
+    .dial-left-2,
+    .dial-left-1,
+    .dial-right-1,
+    .dial-right-2 {
+
+        margin: 0;
+    }
+
+    /* Same Size */
+
+    .dial-large,
+    .dial-medium,
+    .dial-small {
+
+        width: 230px;
+        height: 230px;
+    }
+
+    /* Text */
+
+    .dial-text {
+        font-size: 14px;
+        padding: 18px;
+        line-height: 1.4;
+    }
+
+    .sectors-section {
+        padding: 80px 20px;
+    }
+
+
+    .sectors-header {
+
+        margin-bottom: 50px;
+
+    }
+
+
+    .sectors-header h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+
+    .sectors-header p {
+        font-size: 16px;
+    }
+
+
+    .sector-card {
+
+        min-width: 260px;
+        height: 330px;
+
+    }
+
+    .clients-section {
+
+        padding: 70px 20px;
+
+    }
+
+    .clients-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+    .clients-header h2 {
+
+        font-size: 26px;
+
+    }
+
+    .clients-header p {
+
+        font-size: 16px;
+
+    }
+
+    .client-card {
+
+        padding: 22px;
+
     }
 
 }
