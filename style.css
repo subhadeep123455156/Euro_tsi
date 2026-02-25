@@ -1,0 +1,962 @@
+/* ===============================
+   GLOBAL
+================================= */
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* ===============================
+   HEADER
+================================= */
+
+.custom-header {
+    background-color: #111827;
+    padding: 20px 80px;
+}
+
+/* Logo */
+.logo img {
+    max-height: 50px;
+}
+
+/* Right Side Wrapper */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Menu */
+.navbar-nav {
+    gap: 25px;
+}
+
+.navbar-nav .nav-link {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #FFFFFF !important;
+    transition: 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    opacity: 0.8;
+}
+
+/* Button */
+.magnetic-btn {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: #FFFFFF;
+    background-color: #ED1D24;
+    padding: 20px 24px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+/* ===============================
+   OFFCANVAS
+================================= */
+
+.offcanvas {
+    background-color: #111827;
+}
+
+.offcanvas .nav-link {
+    color: #FFFFFF !important;
+    font-size: 18px;
+    padding: 10px 0;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+
+.hero-section {
+    position: relative;
+    background: url('./images/Rectangle\ 3\ \(2\).png') no-repeat center center/cover;
+    padding: 120px 80px;
+    color: #FFFFFF;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 58px;
+    line-height: 1.2;
+    color: #FFFFFF;
+}
+
+.hero-title span {
+    color: #ED1D24;
+    white-space: nowrap;
+    /* Prevent line break */
+    display: inline-block;
+}
+
+.hero-description {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    margin-top: 30px;
+    gap: 20px;
+}
+
+/* Primary Glow Button */
+
+.primary-btn {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    background: #ED1D24;
+    color: #FFFFFF;
+    padding: 18px 26px;
+    border-radius: 5px;
+    border: none;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.primary-btn:hover {
+    box-shadow: 0 0 15px #ED1D24, 0 0 30px #ED1D24;
+}
+
+/* Liquid Button */
+
+.liquid-btn {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    padding: 18px 26px;
+    border-radius: 5px;
+    border: 2px solid #ED1D24;
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.liquid-btn::before {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #ED1D24;
+    transition: 0.4s ease;
+    z-index: -1;
+}
+
+.liquid-btn:hover::before {
+    top: 0;
+}
+
+.liquid-btn:hover {
+    color: #FFFFFF;
+}
+
+/* ===============================
+   FEATURE OVERLAY SECTION
+================================= */
+
+.feature-overlay-section {
+    position: relative;
+    margin-top: -70px;
+    /* Pull upward over hero */
+    padding: 11px 80px 10px 80px;
+    background: linear-gradient(to bottom, #010A1A00, #010A1A);
+    z-index: 3;
+}
+
+.feature-card {
+    background-color: #111827;
+    border-radius: 10px;
+    padding: 30px 45px;
+}
+
+.feature-item {
+    gap: 12px;
+}
+
+.feature-icon {
+    background-color: #E5191F;
+    border-radius: 5px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon img {
+    width: 54px;
+    height: 54px;
+}
+
+.feature-text {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 17px;
+    color: #FFFFFF;
+    text-align: left;
+}
+
+/* ===============================
+   PROTECTION SECTION
+================================= */
+
+.protection-section {
+    background-color: #010a1a;
+    padding: 180px 80px 90px 80px;
+    overflow: hidden;
+    margin-top: -95px;
+    position: relative;
+    /* required for gradient */
+}
+
+.section-header {
+    margin-bottom: 120px;
+}
+
+.section-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    color: #FFFFFF;
+}
+
+.section-header p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-top: 15px;
+}
+
+/* Wrapper for layering */
+.protection-wrapper {
+    position: relative;
+}
+
+/* TOP ROW (lowest layer) */
+.top-row {
+    margin-bottom: 160px;
+    position: relative;
+    z-index: 1;
+}
+
+/* CENTER IMAGE (above top row) */
+.center-image {
+    position: relative;
+    margin-top: -385px;
+    margin-bottom: -363px;
+    text-align: center;
+    z-index: 2;
+}
+
+.center-image img {
+    max-width: 300px;
+    width: 100%;
+}
+
+/* BOTTOM ROW (highest layer) */
+.bottom-row {
+    margin-top: 160px;
+    position: relative;
+    z-index: 3;
+}
+
+/* Cards */
+.protection-card {
+    background: #ED1D2433;
+    backdrop-filter: blur(10.4px);
+    border-radius: 10px;
+    padding: 25px;
+    color: #FFFFFF;
+    height: 100%;
+}
+
+.protection-card h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.protection-card p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    margin-bottom: 0;
+}
+
+.protection-section .row {
+    --bs-gutter-x: 120px;
+    /* 🔥 increase column gap */
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.protection-section .top-row {
+    --bs-gutter-x: 220px;
+    /* 🔥 increase column gap */
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* Bottom Gradient Overlay */
+.protection-section::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(to bottom, #010A1A00, #010A1A);
+    pointer-events: none;
+    z-index: 3;
+}
+
+/* ===============================
+   SOLUTIONS SECTION
+================================= */
+
+.solutions-section {
+    background: #111827;
+    padding: 120px 80px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Header */
+
+.solutions-header {
+    /* margin-bottom: 140px; */
+}
+
+.align-items-start {
+    --bs-gutter-x: 120px;
+
+}
+
+.solutions-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    color: #FFFFFF;
+    margin-bottom: 50px;
+}
+
+.solutions-header p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    color: #FFFFFF;
+    padding-left: 40px;
+}
+
+/* Blocks */
+
+.solution-block {
+    margin-bottom: 42px;
+    position: relative;
+}
+
+/* Viewfinder Frame */
+
+.viewfinder-frame {
+    position: relative;
+    padding: 25px;
+}
+
+/* Frame overlay span */
+
+.frame-corners {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+/* All 4 corners */
+
+.viewfinder-frame::before,
+.viewfinder-frame::after,
+.frame-corners::before,
+.frame-corners::after {
+    content: "";
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    border: 3px solid #E5191F;
+    animation: framePulse 2s infinite alternate;
+}
+
+/* Top Left */
+.viewfinder-frame::before {
+    top: 0;
+    left: 0;
+    border-right: none;
+    border-bottom: none;
+}
+
+/* Top Right */
+.frame-corners::before {
+    top: 0;
+    right: 0;
+    border-left: none;
+    border-bottom: none;
+}
+
+/* Bottom Left */
+.frame-corners::after {
+    bottom: 0;
+    left: 0;
+    border-right: none;
+    border-top: none;
+}
+
+/* Bottom Right */
+.viewfinder-frame::after {
+    bottom: 0;
+    right: 0;
+    border-left: none;
+    border-top: none;
+}
+
+/* Inner box */
+
+.solution-inner {
+    background: #070E1D;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* prevents vertical shifting */
+    gap: 80px;
+}
+
+/* Content */
+
+.solution-content {
+    flex: 1;
+}
+
+/* Typing heading */
+
+.solution-content h3 {
+    color: #E5191F;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+    display: inline-block;
+    min-height: 40px;
+    border-right: 2px solid #E5191F;
+    padding-right: 6px;
+}
+
+/* Gap */
+
+.content-gap {
+    height: 205px;
+}
+
+.solution-content h4 {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.solution-content p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #F5F5F5;
+}
+
+/* Image */
+
+.solution-image img {
+    width: 400px;
+    height: 415px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Button */
+
+.primary-btn {
+    display: inline-block;
+    background: #E5191F;
+    color: #FFFFFF;
+    padding: 15px 35px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+    box-shadow: 0 0 15px #ED1D24, 0 0 30px #ED1D24;
+}
+
+/* Animation */
+
+@keyframes framePulse {
+    from {
+        opacity: 0.5;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===============================
+   MAINTENANCE SECTION
+================================= */
+
+.maintenance-section {
+    background: #010A1A;
+    padding: 120px 80px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Header */
+
+.maintenance-header h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    font-size: 45px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.maintenance-header p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-bottom: 80px;
+}
+
+/* Dial Layout */
+
+.maintenance-dial-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 80px;
+}
+
+/* Base Dial Item */
+
+.dial-item {
+    position: relative;
+    text-align: center;
+    transition: 0.4s ease;
+}
+
+.dial-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Text Inside Dial */
+
+.dial-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+/* Sizes */
+
+.dial-large {
+    width: 350px;
+    height: 350px;
+    z-index: 3;
+}
+
+.dial-medium {
+    width: 280px;
+    height: 280px;
+    z-index: 2;
+}
+
+.dial-small {
+    width: 220px;
+    height: 220px;
+    z-index: 1;
+}
+
+/* Overlapping Positions */
+
+.dial-left-2 {
+    margin-right: -12px;
+    margin-top: 103px;
+}
+
+.dial-left-1 {
+    margin-right: -15px;
+    margin-top: 55px;
+}
+
+.dial-right-1 {
+    margin-left: -16px;
+    margin-top: 55px;
+}
+
+.dial-right-2 {
+    margin-left: -12px;
+    margin-top: 103px;
+}
+
+/* Bottom Text */
+
+.maintenance-bottom-text p {
+    font-family: 'Public Sans', sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    color: #FFFFFF;
+    margin-bottom: 40px;
+}
+
+
+
+/* ===============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 1200px) {
+    .custom-header {
+        padding: 20px 104px;
+    }
+
+    .magnetic-btn {
+        font-size: 13px;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-section {
+        padding: 40px 100px;
+    }
+
+    .feature-overlay-section {
+        padding: 52px 80px 10px 105px;
+    }
+
+    .feature-card {
+        padding: 25px 20px;
+    }
+
+    .protection-section {
+        background-color: #010a1a;
+        padding: 170px 80px 90px 80px;
+        overflow: hidden;
+        margin-top: -136px;
+        position: relative;
+    }
+}
+
+@media (max-width: 1024px) {
+    .custom-header {
+        padding: 20px 34px;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-section {
+        padding: 40px 27px;
+    }
+
+    .feature-overlay-section {
+        margin-top: -33px;
+        padding: 15px 60px 10px 39px;
+    }
+
+    .feature-card {
+        padding: 30px 20px;
+    }
+
+    .protection-section {
+        background-color: #010a1a;
+        padding: 170px 80px 90px 80px;
+        overflow: hidden;
+        margin-top: -136px;
+        position: relative;
+    }
+}
+
+@media (max-width: 992px) {
+    .custom-header {
+        padding: 20px 20px;
+    }
+
+    .navbar-toggler {
+        filter: invert(1);
+    }
+
+    .hero-section {
+        padding: 100px 20px;
+        text-align: left;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .feature-overlay-section {
+        padding: 17px 20px 30px 20px;
+        margin-top: -50px;
+    }
+
+    .feature-card {
+        padding: 30px 20px;
+    }
+
+    .protection-section {
+        padding: 350px 20px 20px 20px;
+        margin-top: -300px;
+    }
+
+    .section-header h2 {
+        font-size: 32px;
+    }
+
+    .section-header p {
+        font-size: 16px;
+    }
+
+    /* Keep overlap on tablet */
+    .center-image {
+        margin-top: -180px;
+        margin-bottom: -180px;
+        z-index: 0;
+    }
+
+    .top-row,
+    .bottom-row {
+        position: relative;
+        z-index: 2;
+    }
+
+    .protection-section .row {
+        --bs-gutter-x: 40px;
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .solution-inner {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .solution-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .solutions-header p {
+        padding-left: 0px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        background: url('./images/Rectangle\ 3\ \(2\).png') no-repeat center right/cover;
+        padding: 60px 0px;
+    }
+
+    .hero-title {
+        font-size: 20px;
+    }
+
+    .hero-description {
+        font-size: 10px;
+    }
+
+    .primary-btn {
+        font-size: 12px;
+    }
+
+    .liquid-btn {
+        font-size: 12px;
+    }
+
+    .feature-item {
+        flex-direction: row;
+    }
+
+    .feature-text {
+        font-size: 18px;
+    }
+
+    .protection-section {
+        padding: 450px 20px 20px 20px;
+        margin-top: -450px;
+    }
+
+    /* Stack cards but still overlap image */
+    .center-image {
+        margin-top: -120px;
+        margin-bottom: -120px;
+    }
+
+    .center-image img {
+        max-width: 200px;
+    }
+
+    .protection-card {
+        padding: 20px;
+    }
+
+    .protection-card h4 {
+        font-size: 20px;
+    }
+
+    .protection-card p {
+        font-size: 14px;
+    }
+
+    .solutions-section {
+        padding: 70px 20px;
+    }
+
+    /* Header */
+
+    .solutions-header {
+        margin-bottom: 70px;
+    }
+
+    .align-items-start {
+        --bs-gutter-x: 0;
+    }
+
+    .solutions-header h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .solutions-header p {
+        font-size: 14px;
+        padding-left: 0;
+        margin-top: 10px;
+    }
+
+    /* Solution Block */
+
+    .solution-inner {
+        flex-direction: column;
+        gap: 30px;
+        padding: 20px;
+    }
+
+    .solution-content {
+        width: 100%;
+    }
+
+    /* Remove large artificial spacing */
+    .content-gap {
+        display: none;
+    }
+
+    .solution-content h3 {
+        font-size: 22px;
+        min-height: 28px;
+    }
+
+    .solution-content h4 {
+        font-size: 16px;
+    }
+
+    .solution-content p {
+        font-size: 14px;
+    }
+
+    /* Image */
+
+    .solution-image {
+        width: 100%;
+    }
+
+    .solution-image img {
+        width: 100%;
+        height: auto;
+        max-height: 300px;
+    }
+
+    /* Frame Corners Smaller */
+
+    .viewfinder-frame::before,
+    .viewfinder-frame::after,
+    .frame-corners::before,
+    .frame-corners::after {
+        width: 30px;
+        height: 30px;
+        border-width: 2px;
+    }
+
+    /* Button */
+
+    .primary-btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+
+}
